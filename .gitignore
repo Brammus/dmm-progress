@@ -1,0 +1,40 @@
+# Runtime data (per README)
+data/
+
+# macOS
+.DS_Store
+
+# Node / Bun / JS toolchains
+node_modules/
+.npm/
+.pnp/
+.pnp.js
+
+# Bun cache / temp (do NOT ignore bun.lockb by default)
+.bun
+.bunfig.*
+
+# Vite / build outputs
+dist/
+build/
+out/
+.vite/
+*.tgz
+
+# TypeScript
+*.tsbuildinfo
+
+# Editor / IDE
+.vscode/
+*.code-workspace
+.idea/
+*.iml
+*.sublime-workspace
+*.sublime-project
+
+
+# Test / coverage
+coverage/
+coverage-final.json
+lcov-report/
+.nyc_output/

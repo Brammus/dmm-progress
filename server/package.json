@@ -1,0 +1,18 @@
+{
+  "name": "@dmm/server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "test": "bun test",
+    "test:watch": "bun test --watch"
+  },
+  "dependencies": {
+    "@dmm/shared": "workspace:*",
+    "marked": "^11.1.1"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
